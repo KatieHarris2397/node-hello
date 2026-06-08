@@ -1,0 +1,9 @@
+application:
+  name: swift-bird-node-hello
+  pods:
+    - name: app
+      image: "# filled by pipeline"
+      path: /
+      servicePorts:
+        - 8080
+      vars: {}
